@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Enregistrements et documents de consentement : jamais dans le dépôt
+tests/recordings/
+tests/consents/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.zip
+
+# Dépendances et builds
+node_modules/
+dist/
+build/
+.DS_Store
