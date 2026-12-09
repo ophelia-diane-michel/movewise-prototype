@@ -13,14 +13,14 @@ Résumé aligné sur les pages Notion « Prototype low-code/no-code » et « Inf
 
 | ID | Trajet | Premier transport | Second transport | Correspondance |
 | --- | --- | --- | --- | --- |
-| S1 | Paris → Lille → Dunkerque (train → train) | 8 h 00 → 9 h 15 | 9 h 35 → 10 h 45 | 20 min |
+| S1 | Paris → Lille → Dunkerque (train → train) | 8 h 00 → 9 h 15 | 9 h 30 → 10 h 40 | 15 min |
 | S2 | Paris → Lille → Dunkerque (train → train) | 8 h 00 → 9 h 15 | 10 h 10 → 11 h 20 | 55 min |
 | S3 | Paris → Lyon → Grenoble (train → bus) | 8 h 30 → 10 h 30 | 10 h 55 → 12 h 25 | 25 min |
 | S4 | Paris → Lyon → Grenoble (train → bus) | 8 h 30 → 10 h 30 | 11 h 15 → 12 h 45 | 45 min |
 | S5 | Nantes → Rennes → Saint-Malo (train → covoiturage) | 8 h 50 → 10 h 00 | 10 h 30 → 11 h 30 | 30 min |
 | S6 | Nantes → Rennes → Saint-Malo (train → covoiturage) | 8 h 50 → 10 h 00 | 11 h 00 → 12 h 00 | 1 h |
 
-Plage de durées retenue : de 15 minutes à 1 heure. Les valeurs sont fictives : ce ne sont ni des horaires vérifiés ni des seuils de sécurité. Les quais, lieux d'arrivée et de départ et le déplacement entre les deux sont affichés comme « non précisés ».
+Plage de durées retenue : de 15 minutes à 1 heure, de 15 min (S1, durée évoquée par Marc dans le P6) à 1 h (S6). Les valeurs sont fictives : ce ne sont ni des horaires vérifiés ni des seuils de sécurité. Les quais, lieux d'arrivée et de départ et le déplacement entre les deux sont affichés comme « non précisés ».
 
 ## Test envisagé
 
@@ -39,6 +39,7 @@ Repérage et compréhension du temps ; pour chaque scénario, durée et décisio
 - Une attente longue peut être refusée parce qu'elle paraît excessive, pas parce que la correspondance semble irréalisable.
 - Le temps est affiché partout : l'effet de son affichage n'est pas isolé.
 - Répétition et fatigue possibles ; six situations par personne ne font pas six participants ; trois participants ne permettent pas d'établir un seuil valable pour tous.
+- Lecture du choix « Contacter SAV » : il vaut doute ou information manquante (briefing avant le test), confirmé à l'oral par « Pourquoi ce choix ? ».
 - Ordre fixe des trois boutons : un biais de position est possible.
 
 ## Exigences transverses

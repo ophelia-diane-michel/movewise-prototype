@@ -24,8 +24,8 @@ check('six scénarios, identifiants S1 à S6', () => {
 check('aucune incohérence détectée par validateScenarios', () => {
   assert.deepEqual(L.validateScenarios(SCENARIOS), []);
 });
-check('correspondances calculées : 20, 55, 25, 45, 30, 60 min', () => {
-  assert.deepEqual(SCENARIOS.map(s => L.computeScenario(s).waitMin), [20, 55, 25, 45, 30, 60]);
+check('correspondances calculées : 15, 55, 25, 45, 30, 60 min', () => {
+  assert.deepEqual(SCENARIOS.map(s => L.computeScenario(s).waitMin), [15, 55, 25, 45, 30, 60]);
 });
 check('durées des segments calculées à partir des heures', () => {
   const c = SCENARIOS.map(s => L.computeScenario(s));

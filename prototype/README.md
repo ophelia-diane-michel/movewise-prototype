@@ -25,7 +25,7 @@ Aucune installation, aucun serveur, aucune connexion internet. Aucune requête r
 
 | scenario_id | Trajet | Correspondance |
 | --- | --- | --- |
-| S1 | Paris → Lille → Dunkerque, train → train | 20 min |
+| S1 | Paris → Lille → Dunkerque, train → train | 15 min |
 | S2 | Paris → Lille → Dunkerque, train → train | 55 min |
 | S3 | Paris → Lyon → Grenoble, train → bus | 25 min |
 | S4 | Paris → Lyon → Grenoble, train → bus | 45 min |
@@ -66,4 +66,4 @@ Contrôle les six scénarios et leurs durées, l'ordre aléatoire, le format du 
 - L'ordre des trois boutons est fixe : un éventuel biais de position est à prendre en compte dans l'analyse.
 - Six décisions d'une personne ne font pas six participants, et trois participants ne permettent pas d'établir un seuil de durée valable pour tous.
 - Les durées de segments sont affichées sur la chronologie ; elles peuvent aussi influencer les choix.
-- Vérifié dans le navigateur intégré de Claude Code (via un petit serveur local) : le double-clic sur `index.html` (adresse `file://`) reste à confirmer sur l'ordinateur d'Ophelia pendant la session pilote, notamment le téléchargement du CSV.
+- Vérifié dans le navigateur intégré de Claude Code (via un petit serveur local) : le double-clic sur `index.html` (adresse `file://`) et le téléchargement du CSV ont été confirmés sur l'ordinateur d'Ophelia lors de la session pilote (P00, 2026-12-09).

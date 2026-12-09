@@ -1,6 +1,6 @@
 # Prompt de création du prototype — version 1
 
-Statut : **validé par Ophelia le 2026-12-09** (dont le code pilote `P00`), puis lancé. Sources de référence : pages Notion « Informations pour Claude - prompt et prototypage » et « Prototype low-code/no-code ». En cas d'écart, Notion fait foi.
+Statut : **validé par Ophelia le 2026-12-09** (dont le code pilote `P00`), lancé, puis vérifié par une session pilote réussie. Version 1.1 : S1 à 15 min. Sources de référence : pages Notion « Informations pour Claude - prompt et prototypage » et « Prototype low-code/no-code ». En cas d'écart, Notion fait foi.
 
 Décisions par défaut prises dans cette version :
 1. Code de la session pilote : `P00`.
@@ -51,7 +51,7 @@ Le prototype n'est pas un produit : aucune réservation, aucun paiement, aucun m
   5. Heure de départ du second transport et ville du changement.
   6. Bloc du second transport : mode et durée du segment.
   7. Heure d'arrivée et destination finale.
-- Heures au format français : « 8 h 00 », « 10 h 45 ». Durées : « 20 min », « 55 min », « 1 h », « 1 h 15 ».
+- Heures au format français : « 8 h 00 », « 10 h 45 ». Durées : « 15 min », « 55 min », « 1 h », « 1 h 15 ».
 - Trois boutons, **dans cet ordre et avec ces libellés exacts** : « Réserver cette correspondance », « Choisir un autre trajet », « Contacter SAV ». **Même taille, même style, même poids visuel** : aucun bouton n'est mis en avant.
 - Mention permanente discrète : « Simulation — trajets et horaires fictifs. »
 
@@ -73,7 +73,7 @@ Le prototype n'est pas un produit : aucune réservation, aucun paiement, aucun m
 
 | ID | Trajet | Premier transport | Second transport | Correspondance |
 | --- | --- | --- | --- | --- |
-| S1 | Paris → Lille → Dunkerque | Train, 8 h 00 → 9 h 15 | Train, 9 h 35 → 10 h 45 | 20 min |
+| S1 | Paris → Lille → Dunkerque | Train, 8 h 00 → 9 h 15 | Train, 9 h 30 → 10 h 40 | 15 min |
 | S2 | Paris → Lille → Dunkerque | Train, 8 h 00 → 9 h 15 | Train, 10 h 10 → 11 h 20 | 55 min |
 | S3 | Paris → Lyon → Grenoble | Train, 8 h 30 → 10 h 30 | Bus, 10 h 55 → 12 h 25 | 25 min |
 | S4 | Paris → Lyon → Grenoble | Train, 8 h 30 → 10 h 30 | Bus, 11 h 15 → 12 h 45 | 45 min |
@@ -133,4 +133,5 @@ Dis clairement ce que tu as vérifié et ce que tu n'as pas pu vérifier.
 
 ## Versions
 
-- v1 — 2026-12-09 : première version, à relire par Ophelia avant lancement.
+- v1 — 2026-12-09 : première version, validée par Ophelia avant lancement.
+- v1.1 — 2026-12-09 : S1 passe de 20 à 15 min (second train 9 h 30 → 10 h 40) ; le reste est inchangé.

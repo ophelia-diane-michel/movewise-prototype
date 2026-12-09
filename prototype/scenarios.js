@@ -13,9 +13,9 @@
       id: 'S1', depart: 'Paris', changement: 'Lille', arrivee: 'Dunkerque',
       segments: [
         { mode: 'train', depart: '08:00', arrivee: '09:15' },
-        { mode: 'train', depart: '09:35', arrivee: '10:45' }
+        { mode: 'train', depart: '09:30', arrivee: '10:40' }
       ],
-      correspondanceMin: 20
+      correspondanceMin: 15
     },
     {
       id: 'S2', depart: 'Paris', changement: 'Lille', arrivee: 'Dunkerque',

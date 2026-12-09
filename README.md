@@ -13,7 +13,7 @@ Un voyageur qui combine plusieurs transporteurs ne dispose pas toujours des info
 - **Persona de référence** : Derek, voyageur prudent.
 - **Solution retenue** : « détailler le changement », en commençant par le **temps disponible entre deux transports**.
 - **Hypothèse prioritaire (H1)** : afficher ce temps aide Derek à juger si une correspondance lui convient.
-- **Prototype** : six trajets fictifs à deux transports (train → train, train → bus, train → covoiturage), chacun avec une correspondance courte et une plus longue (de 20 min à 1 h), présentés dans un ordre aléatoire. Pour chaque trajet, la personne choisit « Réserver cette correspondance », « Choisir un autre trajet » ou « Contacter SAV ». Aucune réservation, aucun paiement, aucun message réel. Un CSV par session est téléchargé en fin de test.
+- **Prototype** : six trajets fictifs à deux transports (train → train, train → bus, train → covoiturage), chacun avec une correspondance courte et une plus longue (de 15 min à 1 h), présentés dans un ordre aléatoire. Pour chaque trajet, la personne choisit « Réserver cette correspondance », « Choisir un autre trajet » ou « Contacter SAV ». Aucune réservation, aucun paiement, aucun message réel. Un CSV par session est téléchargé en fin de test.
 
 Limites assumées : un test de prototype ne démontre pas une hausse de réservations réelles ; trois participants ne permettent pas d'établir un seuil de durée acceptable pour tous.
 
