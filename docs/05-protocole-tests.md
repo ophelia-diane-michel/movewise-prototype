@@ -1,20 +1,24 @@
 # 05 — Protocole de test
 
-**Statut : à compléter** après les décisions sur le prototype. Le protocole complet suit le template fourni par la formation et reste dans Notion.
+**Statut : rédigé avant les tests** (2026-12-09). Le document de référence est [`protocole-de-test.docx`](protocole-de-test.docx), construit sur le template de la formation (7 pages de rédaction maximum). Les sections « Résultats » et « Après le test » seront complétées après les sessions.
 
-## À fixer avant les tests
+## Résumé
 
-- Hypothèses testables et critères de succès mesurables (indicateur, seuil de validation, signal d'invalidation)
-- Tâche, nombre et ordre des scénarios, conditions d'aide, règles d'interprétation
-- Distinction entre repérage de l'information, compréhension, décision et valeur perçue
+- **Hypothèse testée (H1)** : afficher le temps disponible entre deux transports aide un voyageur prudent (persona Derek) à juger si une correspondance lui convient. H2 et H3 (lieux, déplacement) restent exploratoires.
+- **Format** : test utilisateur modéré, individuel, en présentiel sur l'ordinateur d'Ophelia, environ 30 minutes.
+- **Participants** : 3 (P01 à P03), personnes habituées aux voyages multimodaux. La session pilote P00 est exclue de l'analyse.
+- **Support** : prototype web local, six scénarios dans un ordre aléatoire, trois boutons, question orale « Pourquoi ce choix ? », export CSV par session.
+- **Critères** (exploratoires, 3 participants ne valident rien statistiquement) :
+  - A : décisions (sur 18) où la durée est citée spontanément. Validation ≥ 12 sur 18, dont ≥ 4 sur 6 par participant ; invalidation ≤ 8.
+  - B : participants (sur 3) dont le choix change entre temps court et temps long dans au moins une paire. Validation ≥ 2.
+- Une intention déclarée n'est pas une réservation réelle.
 
 ## Cadre
 
-- Au moins 3 participants, dont l'usage correspond au profil ciblé
-- Test utilisateur modéré, enregistrement écran et audio avec consentement signé (droit à l'image)
-- Un observateur distinct de l'animateur
+- Enregistrement écran et audio avec consentement signé (droit à l'image)
 - Pas d'explication du prototype avant ou pendant le test
+- Participants identifiés uniquement par un code
 
 ## Dans ce dépôt
 
-Seules des **synthèses anonymisées** peuvent être versées dans `tests/`. Les enregistrements et les consentements n'y sont jamais déposés (voir `.gitignore`).
+Seules des **synthèses anonymisées** peuvent être versées dans `tests/`. Les enregistrements, les consentements et les CSV de session n'y sont jamais déposés (voir `.gitignore`).

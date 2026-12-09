@@ -21,7 +21,7 @@ Limites assumées : un test de prototype ne démontre pas une hausse de réserva
 
 | Dossier | Contenu |
 | --- | --- |
-| `docs/` | Cadrage du problème, OST, story map MVP, spécification du prototype, squelette du protocole de test |
+| `docs/` | Cadrage du problème, OST, story map MVP, spécification du prototype, protocole de test (`.docx` et résumé) |
 | `prototype/` | Code du prototype (généré avec Claude Code) : ouvrir `prototype/index.html` |
 | `claude/` | Prompt validé, modèles employés, journal des itérations |
 | `tests/` | Synthèses anonymisées des tests utilisateurs (jamais d'enregistrements ni de CSV bruts) |
@@ -33,8 +33,9 @@ Limites assumées : un test de prototype ne démontre pas une hausse de réserva
 - [x] Décisions avec le mentor : plage de 15 min à 1 h, six scénarios, ordre aléatoire
 - [x] Prompt Claude Code rédigé et validé (`claude/prompt.md`)
 - [x] Prototype généré (`prototype/`), vérifications automatiques et parcours complet contrôlés dans le navigateur
-- [ ] Session pilote (`P00`) sur l'ordinateur d'Ophelia, en double-clic sur `index.html`
-- [ ] Protocole de test complété, 3 tests utilisateurs réalisés
+- [x] Session pilote (`P00`) sur l'ordinateur d'Ophelia, en double-clic sur `index.html`
+- [x] Protocole de test rédigé (`docs/protocole-de-test.docx`)
+- [ ] 3 tests utilisateurs réalisés, protocole complété
 - [ ] Analyse des résultats et recommandations
 
 ## Données et confidentialité
