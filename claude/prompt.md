@@ -1,6 +1,6 @@
 # Prompt de création du prototype — version 1
 
-Statut : **validé par Ophelia le 2026-12-09** (dont le code pilote `P00`), lancé, puis vérifié par une session pilote réussie. Version 1.1 : S1 à 15 min. Sources de référence : pages Notion « Informations pour Claude - prompt et prototypage » et « Prototype low-code/no-code ». En cas d'écart, Notion fait foi.
+Statut : **validé par Ophelia le 2026-12-09** (dont le code pilote `P00`), lancé, puis vérifié par une session pilote réussie. Version 1.2 : S1 à 15 min, identifiants jusqu'à P10. Sources de référence : pages Notion « Informations pour Claude - prompt et prototypage » et « Prototype low-code/no-code ». En cas d'écart, Notion fait foi.
 
 Décisions par défaut prises dans cette version :
 1. Code de la session pilote : `P00`.
@@ -37,7 +37,7 @@ Le prototype n'est pas un produit : aucune réservation, aucun paiement, aucun m
 **Écran A — Accueil (utilisé par Ophelia).**
 - Logo MoveWise.
 - Courte présentation (texte à reprendre tel quel) : « MoveWise aide les voyageurs à comparer des trajets qui combinent plusieurs transports. Cette simulation utilise des trajets fictifs : aucune réservation n'est réellement effectuée. »
-- Champ « Identifiant participant ». Valeurs acceptées : `P00` (pilote), `P01`, `P02`, `P03`. Autre saisie : message d'erreur clair, pas de passage à la suite. Aucune initiale ni nom ne doit pouvoir être saisi ailleurs.
+- Champ « Identifiant participant ». Valeurs acceptées : `P00` (pilote), puis `P01` à `P10`. Autre saisie : message d'erreur clair, pas de passage à la suite. Aucune initiale ni nom ne doit pouvoir être saisi ailleurs.
 - Bouton « Suivant » : tire l'ordre aléatoire des six scénarios (permutation uniforme de Fisher-Yates) et ouvre le premier.
 
 **Écran B — Scénario (un par trajet).**
@@ -135,3 +135,4 @@ Dis clairement ce que tu as vérifié et ce que tu n'as pas pu vérifier.
 
 - v1 — 2026-12-09 : première version, validée par Ophelia avant lancement.
 - v1.1 — 2026-12-09 : S1 passe de 20 à 15 min (second train 9 h 30 → 10 h 40) ; le reste est inchangé.
+- v1.2 — 2026-12-09 : identifiants acceptés étendus de P01–P03 à P01–P10 (P00 reste le pilote), le nombre de participants n'étant pas figé.

@@ -24,7 +24,7 @@ Plage de durées retenue : de 15 minutes à 1 heure, de 15 min (S1, durée évoq
 
 ## Test envisagé
 
-- Trois participants (`P01`, `P02`, `P03`) et une session pilote (`P00`).
+- Trois participants prévus (`P01` à `P03`), identifiants acceptés jusqu'à `P10` si le nombre évolue, et une session pilote (`P00`).
 - Export CSV par session : `participant_id`, `ordre`, `scenario_id`, `choix`. Fichier `P01 - AAAA-MM-JJ - Projet Movewise.csv`, téléchargé sur l'ordinateur, jamais envoyé automatiquement.
 - Le stockage des réponses (y compris sur GitHub) reste soumis aux règles et autorisations applicables.
 

@@ -4,6 +4,8 @@ Prototype testable d'un MVP, réalisé avec **Claude Code** dans le cadre d'un p
 
 > Ce dépôt est un instantané de travail. La documentation de référence reste dans Notion (« Projet 7 — Développez un prototype pour tester une idée ») ; les fichiers de `docs/` en sont des résumés et seront mis à jour au fil des itérations.
 
+**Essayer le prototype en ligne : https://ophelia-diane-michel.github.io/movewise-prototype/** (simulation fictive, aucun appel réseau, un CSV est téléchargé en fin de session).
+
 ## Le problème
 
 Un voyageur qui combine plusieurs transporteurs ne dispose pas toujours des informations nécessaires pour s'engager dans l'achat. Parmi les freins relevés lors de la discovery : l'incertitude sur les correspondances.
