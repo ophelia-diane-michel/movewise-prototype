@@ -18,3 +18,10 @@ node_modules/
 dist/
 build/
 .DS_Store
+
+# Réponses des participants et références de tiers : jamais dans le dépôt
+*.csv
+claude/references/
+
+# Configuration locale de l'outil de prévisualisation
+.claude/

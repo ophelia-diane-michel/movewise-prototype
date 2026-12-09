@@ -13,7 +13,7 @@ Un voyageur qui combine plusieurs transporteurs ne dispose pas toujours des info
 - **Persona de référence** : Derek, voyageur prudent.
 - **Solution retenue** : « détailler le changement », en commençant par le **temps disponible entre deux transports**.
 - **Hypothèse prioritaire (H1)** : afficher ce temps aide Derek à juger si une correspondance lui convient.
-- **Prototype** : une série de trajets fictifs à deux transports, avec des durées de correspondance variables. Pour chaque trajet, la personne choisit de poursuivre, de ne pas retenir le trajet, ou d'indiquer qu'il lui manque des informations. Aucune réservation ni paiement réel.
+- **Prototype** : six trajets fictifs à deux transports (train → train, train → bus, train → covoiturage), chacun avec une correspondance courte et une plus longue (de 20 min à 1 h), présentés dans un ordre aléatoire. Pour chaque trajet, la personne choisit « Réserver cette correspondance », « Choisir un autre trajet » ou « Contacter SAV ». Aucune réservation, aucun paiement, aucun message réel. Un CSV par session est téléchargé en fin de test.
 
 Limites assumées : un test de prototype ne démontre pas une hausse de réservations réelles ; trois participants ne permettent pas d'établir un seuil de durée acceptable pour tous.
 
@@ -22,17 +22,18 @@ Limites assumées : un test de prototype ne démontre pas une hausse de réserva
 | Dossier | Contenu |
 | --- | --- |
 | `docs/` | Cadrage du problème, OST, story map MVP, spécification du prototype, squelette du protocole de test |
-| `prototype/` | Code du prototype (généré avec Claude Code) |
-| `claude/` | Prompts utilisés, modèles employés, journal des itérations |
-| `tests/` | Synthèses anonymisées des tests utilisateurs (jamais d'enregistrements) |
+| `prototype/` | Code du prototype (généré avec Claude Code) : ouvrir `prototype/index.html` |
+| `claude/` | Prompt validé, modèles employés, journal des itérations |
+| `tests/` | Synthèses anonymisées des tests utilisateurs (jamais d'enregistrements ni de CSV bruts) |
 
 ## État d'avancement
 
 - [x] Cadrage, OST, Lean UX Canvas, story map MVP
 - [x] Idée de prototype choisie (série de trajets à durées variables)
-- [ ] Décisions à valider avec le mentor (plage de durées, nombre de scénarios, ordre aléatoire)
-- [ ] Prompt Claude Code rédigé
-- [ ] Prototype généré et testé en interne
+- [x] Décisions avec le mentor : plage de 15 min à 1 h, six scénarios, ordre aléatoire
+- [x] Prompt Claude Code rédigé et validé (`claude/prompt.md`)
+- [x] Prototype généré (`prototype/`), vérifications automatiques et parcours complet contrôlés dans le navigateur
+- [ ] Session pilote (`P00`) sur l'ordinateur d'Ophelia, en double-clic sur `index.html`
 - [ ] Protocole de test complété, 3 tests utilisateurs réalisés
 - [ ] Analyse des résultats et recommandations
 
