@@ -11,7 +11,7 @@ Aucune installation, aucun serveur, aucune connexion internet. Aucune requête r
 
 ## Déroulé d'une session
 
-1. **Accueil** : saisir l'identifiant participant (`P01`, `P02`, `P03`, ou `P00` pour la session pilote), puis « Suivant ». L'ordre des six scénarios est tiré au hasard à ce moment-là.
+1. **Accueil** : saisir l'identifiant participant (`P01` à `P10`, ou `P00` pour la session pilote), puis « Suivant ». L'ordre des six scénarios est tiré au hasard à ce moment-là.
 2. **Chaque trajet** : le participant choisit « Réserver cette correspondance », « Choisir un autre trajet » ou « Contacter SAV ». Le choix est verrouillé et le message est le même pour les trois (« Votre choix est enregistré. »).
 3. **Question orale** : poser « Pourquoi ce choix ? », puis cliquer sur « Scénario suivant ».
 4. **Fin** : après le sixième choix, « Terminer la session » puis « Télécharger le CSV ».

@@ -10,7 +10,7 @@
     'Choisir un autre trajet',
     'Contacter SAV'
   ];
-  var ALLOWED_IDS = ['P00', 'P01', 'P02', 'P03'];
+  var ALLOWED_IDS = ['P00', 'P01', 'P02', 'P03', 'P04', 'P05', 'P06', 'P07', 'P08', 'P09', 'P10'];
   var CSV_HEADER = ['participant_id', 'ordre', 'scenario_id', 'choix'];
   var EXPECTED_SCENARIO_COUNT = 6;
 
@@ -90,7 +90,7 @@
     return a;
   }
 
-  /** Renvoie le code normalisé (P00 à P03) ou null s'il n'est pas autorisé. */
+  /** Renvoie le code normalisé (P00 à P10) ou null s'il n'est pas autorisé. */
   function normalizeParticipantId(input) {
     var v = String(input == null ? '' : input).trim().toUpperCase();
     return ALLOWED_IDS.indexOf(v) >= 0 ? v : null;

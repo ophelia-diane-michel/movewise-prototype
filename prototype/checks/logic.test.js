@@ -85,13 +85,15 @@ check('chaque scénario peut apparaître à chaque position (6 000 tirages)', ()
 });
 
 console.log('Identifiant participant');
-check('P00 à P03 acceptés, avec espaces et minuscules tolérés', () => {
+check('P00 à P10 acceptés, avec espaces et minuscules tolérés', () => {
   assert.equal(L.normalizeParticipantId('P00'), 'P00');
   assert.equal(L.normalizeParticipantId(' p01 '), 'P01');
   assert.equal(L.normalizeParticipantId('P03'), 'P03');
+  assert.equal(L.normalizeParticipantId('P05'), 'P05');
+  assert.equal(L.normalizeParticipantId('P10'), 'P10');
 });
 check('tout autre code est refusé (dont initiales)', () => {
-  ['', 'P04', 'P1', 'OM', 'Ophelia', 'P011', null, undefined].forEach(v => {
+  ['', 'P11', 'P1', 'OM', 'Ophelia', 'P011', null, undefined].forEach(v => {
     assert.equal(L.normalizeParticipantId(v), null, String(v));
   });
 });
